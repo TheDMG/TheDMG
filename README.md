@@ -1,4 +1,11 @@
 <div align="center">
+    <div float="left" align="center">
+        <img src="./imgs/device.gif" width="50%"/>
+        <!-- <div> -->
+                    <img src="./imgs/cd.gif" width="10%">
+        <!-- </div> -->
+        <h1></h1><br>
+    </div>
     <div>
         <img src="./imgs/netscape.gif" alt="Netscape" />
         <span>&nbsp;&nbsp;&nbsp;</span>
